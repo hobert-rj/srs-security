@@ -1,6 +1,6 @@
 # SRS-Security Compiler
 
-This project compiles various adblock and IP blocklists into a unified ruleset (`srs-security.srs`) for use with Sing-box.
+This project compiles various adblock and IP blocklists into Sing-box rule sets in three variants (`srs-security-light.srs`, `srs-security-medium.srs`, `srs-security-full.srs`).
 
 ## Setup
 
@@ -17,7 +17,7 @@ This project compiles various lists to block a comprehensive range of undesirabl
 *   **Domains** commonly associated with advertising, tracking, and phishing activities.
 *   **IP addresses (both IPv4 and IPv6)** identified as sources of spam or other malicious traffic.
 
-This results in a unified ruleset (`srs-security.srs`) for blocking these types of unwanted connections.
+The result is a set of compiled rule sets (`srs-security-light.srs`, `srs-security-medium.srs`, `srs-security-full.srs`) for blocking these types of unwanted connections.
 
 ## Rule Set Versions
 
@@ -61,7 +61,7 @@ To compile the ruleset, you can choose from different versions:
     sing-box rule-set compile --output srs-security-medium.srs compiled-rules-medium.json
     ```
 
-*   **Current Version (Default)**: Includes all available domain and IP blocklists.
+*   **Full Version (Default)**: Includes all available domain and IP blocklists.
     ```bash
     node compile-rules.js --version=full
     # or simply
@@ -100,7 +100,7 @@ To use the compiled `.srs` files with Sing-box, add a rule set configuration sim
 }
 ```
 
-### Current Version
+### Full Version
 ```json
 {
   "tag": "srs-security-full-rules",
