@@ -1,14 +1,14 @@
 {
   "name": "srs-compiler",
   "version": "1.0.0",
-  "main": "main.js",
+  "main": "compile-rules.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
+  "author": "Hossein Rajabi",
   "license": "ISC",
-  "description": "",
+  "description": "Compiles adblock and IP blocklists into Sing-box rule sets.",
   "dependencies": {
     "axios": "^1.10.0"
   }
